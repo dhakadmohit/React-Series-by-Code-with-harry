@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: black;
+  padding: 5px 30px;
+  color: white;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #ffdd57;
+}
+
+.content {
+  padding: 30px;
+}
+
+/* Add this to your App.css */
+.search-container {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: 20px; /* spacing from nav-links */
+}
+
+.search-container input {
+  padding: 5px 8px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+}
+
+.search-container button {
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: none;
+  background-color: #ffdd57;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.search-container button:hover {
+  background-color: #ffc107;
+}
+/* Container for Textforms */
+.textforms-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* space between label and textarea */
+  margin: 20px 0;
+}
+
+/* Label styling */
+.textforms-container label {
+  font-weight: bold;
+  margin-bottom: 4px;
+  font-size: 16px;
+}
+
+/* Textarea styling */
+.textforms-container textarea {
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical; /* allow vertical resize */
+  min-height: 60px;
+  max-width: 100%;
+}
+
+/* Focus effect */
+.textforms-container textarea:focus {
+  outline: none;
+  border-color: #0d6efd; /* match navbar color maybe */
+  box-shadow: 0 0 5px rgba(13, 110, 253, 0.5);
+}
+
+#btn {
+  background: #0d6efd;   /* blue background */
+  color: white;          /* white text */
+  padding: 8px 16px;     /* space inside button */
+  border: none;          /* remove default border */
+  border-radius: 4px;    /* rounded corners */
+  font-size: 14px;
+  cursor: pointer;       /* pointer on hover */
+  transition: background 0.3s ease;
+}
+
+#btn:hover {
+  background: #0b5ed7;   /* darker blue on hover */
+}
+
+#btn:active {
+  background: #0a58ca;   /* even darker when clicked */
+}
